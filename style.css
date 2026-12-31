@@ -1,0 +1,48 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #999;
+}
+
+h1, h2, p {
+    text-align: center;
+    color: #176b70;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #087f8c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.patient-card {
+    background: #f0fafa;
+    padding: 15px;
+    margin-top: 15px;
+    border-left: 5px solid #087f8c;
+    border-radius: 6px;
+}
