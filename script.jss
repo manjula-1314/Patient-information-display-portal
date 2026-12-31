@@ -1,4 +1,3 @@
-
 document.getElementById("patientForm")
 .addEventListener("submit", function(event) {
 
